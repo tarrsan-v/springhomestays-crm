@@ -1,0 +1,193 @@
+{
+ "june2026": {
+  "residents": 42,
+  "occupied": 42,
+  "vacant_rows": 4,
+  "rent_sum": 427360.0,
+  "eb_sum": 50390.0,
+  "total_sum": 477750.0,
+  "paid_yes": 42,
+  "pending": 0,
+  "notpaid_no": 0,
+  "footer": {
+   "footer_rent": 427360.0,
+   "footer_eb": 50390.0,
+   "footer_total": 477750.0
+  },
+  "refund_rows": 1,
+  "expense_total_rows": [
+   {
+    "month": "june2026",
+    "total_expense": 73000,
+    "note": null,
+    "colZ": null
+   },
+   {
+    "month": "june2026",
+    "total_expense": 148000,
+    "note": null,
+    "colZ": null
+   },
+   {
+    "month": "june2026",
+    "total_expense": 183208,
+    "note": null,
+    "colZ": null
+   }
+  ]
+ },
+ "july 2026": {
+  "residents": 40,
+  "occupied": 40,
+  "vacant_rows": 3,
+  "rent_sum": 399000.0,
+  "eb_sum": 51107.0,
+  "total_sum": 450107.0,
+  "paid_yes": 34,
+  "pending": 0,
+  "notpaid_no": 0,
+  "footer": {
+   "footer_rent": 399000.0,
+   "footer_eb": 51107.0,
+   "footer_total": 450107.0
+  },
+  "refund_rows": 2,
+  "expense_total_rows": [
+   {
+    "month": "july 2026",
+    "total_expense": 36275,
+    "note": "Total",
+    "colZ": 148000
+   }
+  ]
+ },
+ "August 2026": {
+  "residents": 43,
+  "occupied": 43,
+  "vacant_rows": 0,
+  "rent_sum": 429600.0,
+  "eb_sum": 51559.0,
+  "total_sum": 461159.0,
+  "paid_yes": 36,
+  "pending": 4,
+  "notpaid_no": 1,
+  "footer": {
+   "footer_rent": 429600.0,
+   "footer_eb": 51559.0,
+   "footer_total": 461159.0
+  },
+  "refund_rows": 1,
+  "expense_total_rows": [
+   {
+    "month": "August 2026",
+    "total_expense": 46265,
+    "note": "Total",
+    "colZ": 148000
+   }
+  ]
+ },
+ "September 2026": {
+  "residents": 40,
+  "occupied": 40,
+  "vacant_rows": 4,
+  "rent_sum": 399900.0,
+  "eb_sum": 50564.0,
+  "total_sum": 428034.0,
+  "paid_yes": 33,
+  "pending": 0,
+  "notpaid_no": 2,
+  "footer": {
+   "footer_rent": 399900.0,
+   "footer_eb": 50564.0,
+   "footer_total": 428034.0
+  },
+  "refund_rows": 1,
+  "expense_total_rows": [
+   {
+    "month": "September 2026",
+    "total_expense": 41765,
+    "note": "Total",
+    "colZ": 148000
+   }
+  ]
+ },
+ "October 2026": {
+  "residents": 39,
+  "occupied": 39,
+  "vacant_rows": 4,
+  "rent_sum": 388100.0,
+  "eb_sum": 44619.0,
+  "total_sum": 397943.0,
+  "paid_yes": 33,
+  "pending": 0,
+  "notpaid_no": 3,
+  "footer": {
+   "footer_rent": 396600.0,
+   "footer_eb": 46307.0,
+   "footer_total": 408131.0
+  },
+  "refund_rows": 0,
+  "expense_total_rows": [
+   {
+    "month": "October 2026",
+    "total_expense": 24833,
+    "note": "Total",
+    "colZ": 148000
+   }
+  ]
+ },
+ "NOVEMBER2026": {
+  "residents": 40,
+  "occupied": 40,
+  "vacant_rows": 2,
+  "rent_sum": 436000.0,
+  "eb_sum": 37023.0,
+  "total_sum": 465523.0,
+  "paid_yes": 36,
+  "pending": 0,
+  "notpaid_no": 2,
+  "footer": {
+   "footer_rent": 436000.0,
+   "footer_eb": 38786.0,
+   "footer_total": 467286.0
+  },
+  "refund_rows": 0,
+  "expense_total_rows": [
+   {
+    "month": "NOVEMBER2026",
+    "total_expense": 24833,
+    "note": "Total",
+    "colZ": 148000
+   }
+  ]
+ },
+ "DECEMBER2026": {
+  "residents": 40,
+  "occupied": 40,
+  "vacant_rows": 3,
+  "rent_sum": 393500.0,
+  "eb_sum": 31680.0,
+  "total_sum": 428580.0,
+  "paid_yes": 38,
+  "pending": 0,
+  "notpaid_no": 2,
+  "footer": {
+   "footer_rent": 393500.0,
+   "footer_eb": 31680.0,
+   "footer_total": 428580.0
+  },
+  "refund_rows": 0,
+  "expense_total_rows": [
+   {
+    "month": "DECEMBER2026",
+    "total_expense": 24833,
+    "note": "Total",
+    "colZ": 148000
+   }
+  ]
+ },
+ "JANUARY2027": {
+  "residents": 0,
+  "note": "empty or no header"
+ }
+}

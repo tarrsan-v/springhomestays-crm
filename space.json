@@ -1,0 +1,9 @@
+{
+  "description": "A private CRM for SpringHomestays, a Chennai homestay business, to manage residents, rooms, rent, refunds, vacating residents, EB bills, groceries, expenses and finances.",
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "SpringHomestays Management",
+  "platformVersion": 31,
+  "runtime": "typescript",
+  "slug": "springhomestays-management"
+}
